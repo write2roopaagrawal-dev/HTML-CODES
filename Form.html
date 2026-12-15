@@ -31,5 +31,45 @@
 
         <br>
 
+        <fieldset>
+            <legend>Your Visit</legend>
+
+            <label>Choose your Doctor</label><br>
+            <select id="doctor">
+                <option value="">-- Select a doctor -- </option>
+                <option value="dr-ray">Dr. Ray - General </option>
+                <option value="dr-lee"> Dr. lee- teeth </option>
+                <option value="dr-sam"> Dr. sam- eyes </option>
+            </select><br><br>
+
+            <label>Why are you visiting</label><br>
+            <input type="radio" name="reason" value="fever"> Fever<br>
+            <input type="radio" name="reason" value="cold"> Cold <br>
+            <input type="radio" name="reason" value="checkup"> checkup<br>
+            <input type="radio" name="reason" value="tooth"> Tooth pain<br><br>
+
+            <label>Any note for the doctor</label><br>
+            <textarea id="note" row="3" cols="35"
+            placeholder="e.g. I have had a sore t/hoat for 2days."></textarea><br>
+
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <lagend>Preferred Visit Day</lagend>
+
+            <input type="checkbox" value="mon"> Monday<br>
+            <input type="checkbox" value="wed"> Wdnesday<br>
+            <input type="checkbox" value="Fri"> friday<br>
+
+        </fieldset>
+
+        <br>
+        <input type="submit" value="Book My appointment">
+
     </form>
-</bo
+
+</body>
+
+</html>
